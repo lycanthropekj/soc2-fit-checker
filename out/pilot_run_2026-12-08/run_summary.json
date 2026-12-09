@@ -1,0 +1,12 @@
+{
+ "accounts_in": 37,
+ "duplicates_dropped": 0,
+ "by_status": {
+  "not_found": 9,
+  "confirmed": 15,
+  "fetch_error": 11,
+  "js_trust_center": 2
+ },
+ "http_requests": 455,
+ "wall_seconds": 121.3
+}

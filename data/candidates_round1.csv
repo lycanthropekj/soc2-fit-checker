@@ -1,0 +1,38 @@
+company,domain,segment,discovery_source
+Narmi,narmi.com,banking,known vendor list (credit union / community bank digital banking)
+Bankjoy,bankjoy.com,banking,web search: SOC 2 Type II credit unions community banks
+KlariVis,klarivis.com,banking,web search: SOC 2 Type II credit unions community banks
+Janusea,janusea.com,banking,web search: CUInsight press release
+Fuse,fusefinance.com,banking,web search: loan origination SOC 2
+RiskExec,riskexec.com,banking,web search: SOC 2 Type II examination Jan 2026
+Eltropy,eltropy.com,banking,web search: Eltropy SOC 2 press page
+Digital Align,digitalaligncorp.com,banking,web search: PR Newswire
+Interface.ai,interface.ai,banking,known vendor list (credit union AI)
+Zest AI,zest.ai,banking,known vendor list (credit union lending AI)
+Posh,posh.ai,banking,known vendor list (bank conversational AI)
+Larky,larky.com,banking,known vendor list (credit union engagement)
+Boost Insurance,boostinsurance.com,insurance,web search: Business Wire Feb 2025
+OWIT Global,owitglobal.com,insurance,web search: InsuranceNewsNet
+Joshu,joshu.insure,insurance,web search: fintechfutures recert
+Hi Marley,himarley.com,insurance,known vendor list (insurance claims messaging)
+Socotra,socotra.com,insurance,known vendor list (insurance core platform)
+Federato,federato.ai,insurance,known vendor list (underwriting platform)
+Gradient AI,gradientai.com,insurance,known vendor list (insurance AI)
+Loyal,loyalhealth.com,healthcare,web search: PR Newswire SOC 2 Type II
+Azalea Health,azaleahealth.com,healthcare,web search: PR Newswire SOC 2 Type 2
+Casechek,casechek.com,healthcare,web search: PRWeb SOC 2 Type II
+Red Rover Health,redroverhealth.com,healthcare,web search: PR Newswire SOC 2 Type 2
+MediStreams,medistreams.com,healthcare,web search: SOC 2 Type II 2026
+ClinIntell,clinintell.com,healthcare,web search: KirkpatrickPrice press release
+Lightning Step,lightningstep.com,healthcare,web search: Business Wire Jan 2026
+Infinitus,infinitus.ai,healthcare,known vendor list (payer/provider voice AI)
+Particle Health,particlehealth.com,healthcare,known vendor list (health data API)
+Zus Health,zushealth.com,healthcare,known vendor list (health data platform)
+Canvas Medical,canvasmedical.com,healthcare,known vendor list (EMR)
+Healthie,gethealthie.com,healthcare,known vendor list (EHR for virtual care)
+Luma Health,lumahealth.io,healthcare,known vendor list (patient engagement)
+Tennr,tennr.com,healthcare,known vendor list (referral automation)
+FusionIQ,fusioniq.io,wealth,web search: thewealthadvisor SOC 2 Type II
+MyVest,myvest.com,wealth,web search: SOC certifications Jul 2026
+Psympl,psympl.com,wealth,web search: Webull news Jul 2026
+The Mortgage Office,themortgageoffice.com,lending,web search: SOC 2 Type II compliance
